@@ -1,0 +1,8 @@
+{
+  "name": "Neon Jump",
+  "description": "Burn calories, not just time! Experience a synthwave-inspired, neon-glowing infinite runner powered by MediaPipe - jump in real life to dodge obstacles!",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
